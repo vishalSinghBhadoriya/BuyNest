@@ -28,6 +28,14 @@ BuyNest provides a complete frontend shopping experience, including product disc
 
 ---
 
+## Engineering Highlights
+
+- **Shared state:** Context API for cross-component shopping and theme state.
+- **Persistence:** Browser localStorage retains cart, favourites and demo order history.
+- **Routing:** React Router supports product discovery, detail pages and checkout.
+- **Data layer:** Local JSON catalogue keeps the demo independent of external product services.
+- **Deployment:** Vite and GitHub Actions publish a static SPA with a 404 fallback for direct navigation.
+
 ## Tech Stack
 
 | Technology | Purpose |
